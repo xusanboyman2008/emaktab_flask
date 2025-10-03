@@ -7,5 +7,7 @@ aiogram
 telegraph
 flask
 aiosqlite
+gunicorn 
 sqlalchemy
 flask[async]
+
